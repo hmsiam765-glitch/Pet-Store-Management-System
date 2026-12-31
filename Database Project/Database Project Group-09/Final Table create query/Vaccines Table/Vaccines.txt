@@ -1,0 +1,10 @@
+CREATE TABLE Vaccines (
+    Vid int constraint Vaccines_Vid_pk primary key not null,
+    Vname varchar2(100),
+    Price int,
+    Expire_date DATE,
+    Dose_requirements varchar2(255),
+    Did int constraint Vaccines_Did_fk references Doctors(Did)
+)
+
+Desc Vaccines

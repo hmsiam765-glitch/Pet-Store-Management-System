@@ -1,0 +1,14 @@
+create sequence Pets_seq
+start with 1
+increment by 1
+
+CREATE TABLE Pets (
+    Pid int constraint Pets_Pid_pk primary key not null,
+    Pname varchar2(100),
+    Breed varchar2(100),
+    Colour varchar2(50),
+    Price int,
+    Oid int constraint Pets_Oid_fk references Owners(Oid)
+)
+
+Desc Pets

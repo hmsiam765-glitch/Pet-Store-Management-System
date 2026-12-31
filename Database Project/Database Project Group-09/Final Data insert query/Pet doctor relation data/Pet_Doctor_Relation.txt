@@ -1,0 +1,12 @@
+INSERT INTO Pet_Doctor_Relation (Pid,Pname,Breed,Colour,Price,Did) VALUES (10,'SHADOW','Golden Retriever','GOLDEN',5000,1)
+INSERT INTO Pet_Doctor_Relation (Pid,Pname,Breed,Colour,Price,Did) VALUES (20,'DAISY','PERSIAN CAT','WHITE',6000,2)
+INSERT INTO Pet_Doctor_Relation (Pid,Pname,Breed,Colour,Price,Did) VALUES (30,'OREO','GERMAN SHEPHERD','BROWN',7000,3)
+INSERT INTO Pet_Doctor_Relation (Pid,Pname,Breed,Colour,Price,Did) VALUES (40,'SIMBA','Maine Coon','GOLDEN',8000,4)
+INSERT INTO Pet_Doctor_Relation (Pid,Pname,Breed,Colour,Price,Did) VALUES (50,'LUNA','Labrador Retriever','GRAY',9000,5)
+INSERT INTO Pet_Doctor_Relation (Pid,Pname,Breed,Colour,Price,Did) VALUES (60,'ROCKY','Siamese Cat','CREAM',12000,6)
+INSERT INTO Pet_Doctor_Relation (Pid,Pname,Breed,Colour,Price,Did) VALUES (70,'COCO','Pomeranian','TAN',15000,7)
+INSERT INTO Pet_Doctor_Relation (Pid,Pname,Breed,Colour,Price,Did) VALUES (80,'BELLA','Bengal Cat','ORANGE',11000,8)
+INSERT INTO Pet_Doctor_Relation (Pid,Pname,Breed,Colour,Price,Did) VALUES (90,'MAX','Siberian Husky','SPOTTED',9500,9)
+INSERT INTO Pet_Doctor_Relation (Pid,Pname,Breed,Colour,Price,Did) VALUES (100,'GINGER','Ragdoll','Brindle',8700,10)
+
+Select * From Pet_Doctor_Relation

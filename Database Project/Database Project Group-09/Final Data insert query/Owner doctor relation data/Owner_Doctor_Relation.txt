@@ -1,0 +1,12 @@
+INSERT INTO Owner_Doctor_Relation (ODid, Oid, Did) VALUES (1, 1, 1)
+INSERT INTO Owner_Doctor_Relation (ODid, Oid, Did) VALUES (2, 2, 2)
+INSERT INTO Owner_Doctor_Relation (ODid, Oid, Did) VALUES (3, 3, 3)
+INSERT INTO Owner_Doctor_Relation (ODid, Oid, Did) VALUES (4, 4, 4)
+INSERT INTO Owner_Doctor_Relation (ODid, Oid, Did) VALUES (5, 5, 5)
+INSERT INTO Owner_Doctor_Relation (ODid, Oid, Did) VALUES (6, 6, 6)
+INSERT INTO Owner_Doctor_Relation (ODid, Oid, Did) VALUES (7, 7, 7)
+INSERT INTO Owner_Doctor_Relation (ODid, Oid, Did) VALUES (8, 8, 8)
+INSERT INTO Owner_Doctor_Relation (ODid, Oid, Did) VALUES (9, 9, 9)
+INSERT INTO Owner_Doctor_Relation (ODid, Oid, Did) VALUES (10, 10, 10)
+
+Select * From Owner_Doctor_Relation

@@ -1,0 +1,12 @@
+INSERT INTO Owners (Oid, Oname, Shop_address, Registration_date, Total_sell, Phone) VALUES (1, 'John Smith', '123 Main St', TO_DATE('2022-01-15', 'YYYY-MM-DD'), 5000, '9876543210')
+INSERT INTO Owners (Oid, Oname, Shop_address, Registration_date, Total_sell, Phone) VALUES (2, 'Emily Davis', '456 Elm St', TO_DATE('2023-03-10', 'YYYY-MM-DD'), 4500, '9876543211')
+INSERT INTO Owners (Oid, Oname, Shop_address, Registration_date, Total_sell, Phone) VALUES (3, 'Michael Brown', '789 Oak St', TO_DATE('2021-05-20', 'YYYY-MM-DD'), 6000, '9876543212')
+INSERT INTO Owners (Oid, Oname, Shop_address, Registration_date, Total_sell, Phone) VALUES (4, 'Sarah Wilson', '101 Pine St', TO_DATE('2020-09-30', 'YYYY-MM-DD'), 5500, '9876543213')
+INSERT INTO Owners (Oid, Oname, Shop_address, Registration_date, Total_sell, Phone) VALUES (5, 'David Miller', '202 Birch St', TO_DATE('2019-11-15', 'YYYY-MM-DD'), 7000, '9876543214')
+INSERT INTO Owners (Oid, Oname, Shop_address, Registration_date, Total_sell, Phone) VALUES (6, 'Laura Garcia', '303 Cedar St', TO_DATE('2022-03-01', 'YYYY-MM-DD'), 4800, '9876543215')
+INSERT INTO Owners (Oid, Oname, Shop_address, Registration_date, Total_sell, Phone) VALUES (7, 'Robert Martinez', '404 Maple St', TO_DATE('2023-07-15', 'YYYY-MM-DD'), 6500, '9876543216')
+INSERT INTO Owners (Oid, Oname, Shop_address, Registration_date, Total_sell, Phone) VALUES (8, 'Sophia Lee', '505 Walnut St', TO_DATE('2021-12-25', 'YYYY-MM-DD'), 5300, '9876543217')
+INSERT INTO Owners (Oid, Oname, Shop_address, Registration_date, Total_sell, Phone) VALUES (9, 'James Harris', '606 Cherry St', TO_DATE('2020-06-10', 'YYYY-MM-DD'), 4700, '9876543218')
+INSERT INTO Owners (Oid, Oname, Shop_address, Registration_date, Total_sell, Phone) VALUES (10, 'Isabella Clark', '707 Poplar St', TO_DATE('2022-08-05', 'YYYY-MM-DD'), 5900, '9876543219')
+
+Select * From Owners 

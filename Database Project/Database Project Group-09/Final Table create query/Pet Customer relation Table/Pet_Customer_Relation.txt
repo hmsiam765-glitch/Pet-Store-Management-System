@@ -1,0 +1,10 @@
+CREATE TABLE Pet_Customer_Relation (
+    Pid int constraint Pet_Customer_Relation_Pid_pk primary key not null,
+    Pname varchar2(50),
+    Breed varchar2(50),
+    Colour varchar2(100),
+    Price int,
+    Cid int constraint Pet_Customer_Relation_Cid_fk references Customers(Cid) 
+)
+
+Desc Pet_Customer_Relation

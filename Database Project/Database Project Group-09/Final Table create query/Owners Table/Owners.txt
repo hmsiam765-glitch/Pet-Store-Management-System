@@ -1,0 +1,10 @@
+CREATE TABLE Owners (
+    Oid int constraint Owners_oid_pk primary key not null,
+    Oname varchar2(100),
+    Shop_address varchar2(255),
+    Registration_date DATE,
+    Total_sell int,
+    Phone varchar2(15)
+)
+
+Desc Owners

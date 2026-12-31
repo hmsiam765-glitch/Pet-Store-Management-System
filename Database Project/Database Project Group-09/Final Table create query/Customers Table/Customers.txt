@@ -1,0 +1,13 @@
+create sequence Customers_seq
+start with 1
+increment by 1
+
+CREATE TABLE Customers (
+    Cid int constraint Customers_Cid_pk primary key not null,
+    Cname varchar2(100),
+    Review varchar2(100),
+    Email varchar2(100),
+    Phone varchar2(15),
+    Total_purchase int
+)
+Desc Customers

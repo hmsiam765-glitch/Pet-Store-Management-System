@@ -1,0 +1,13 @@
+CREATE TABLE Doctors (
+    Did int constraint Doctors_Did_pk primary key not null,
+    Dname varchar2(100),
+    Salary int,
+    Phone varchar2(15),
+    Join_date DATE,
+    Status varchar2(50),
+    Specialization varchar2(100),
+    Clinic_address varchar2(255)
+)
+
+Desc Doctors
+

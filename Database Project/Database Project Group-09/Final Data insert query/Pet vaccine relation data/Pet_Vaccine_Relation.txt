@@ -1,0 +1,12 @@
+INSERT INTO Pet_Vaccine_Relation (VPid, Vid, Pid) VALUES (1, 1, 1) 
+INSERT INTO Pet_Vaccine_Relation (VPid, Vid, Pid) VALUES (2, 2, 2) 
+INSERT INTO Pet_Vaccine_Relation (VPid, Vid, Pid) VALUES (3, 3, 3) 
+INSERT INTO Pet_Vaccine_Relation (VPid, Vid, Pid) VALUES (4, 4, 4)
+INSERT INTO Pet_Vaccine_Relation (VPid, Vid, Pid) VALUES (5, 5, 5) 
+INSERT INTO Pet_Vaccine_Relation (VPid, Vid, Pid) VALUES (6, 6, 6) 
+INSERT INTO Pet_Vaccine_Relation (VPid, Vid, Pid) VALUES (7, 7, 7) 
+INSERT INTO Pet_Vaccine_Relation (VPid, Vid, Pid) VALUES (8, 8, 8) 
+INSERT INTO Pet_Vaccine_Relation (VPid, Vid, Pid) VALUES (9, 9, 9) 
+INSERT INTO Pet_Vaccine_Relation (VPid, Vid, Pid) VALUES (10, 10, 10)
+
+Select * From Pet_Vaccine_Relation

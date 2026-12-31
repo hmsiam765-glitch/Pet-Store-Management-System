@@ -1,0 +1,13 @@
+INSERT INTO Pet_Customer_Relation (Pid,Pname,Breed,Colour,Price,Cid) VALUES (15,'OREO','German Shepherd','BROWN',7000,2)
+INSERT INTO Pet_Customer_Relation (Pid,Pname,Breed,Colour,Price,Cid) VALUES (11,'SHADOW','Golden Retriever','GOLDEN',5000,4)
+INSERT INTO Pet_Customer_Relation (Pid,Pname,Breed,Colour,Price,Cid) VALUES (13,'DAISY','Persian Cat','WHITE',6000,6)
+INSERT INTO Pet_Customer_Relation (Pid,Pname,Breed,Colour,Price,Cid) VALUES (18,'SIMBA','Maine Coon','GOLDEN',8000,8)
+INSERT INTO Pet_Customer_Relation (Pid,Pname,Breed,Colour,Price,Cid) VALUES (104,'LUNA','Labrador Retriever','GRAY',9000,3)
+INSERT INTO Pet_Customer_Relation (Pid,Pname,Breed,Colour,Price,Cid) VALUES (124,'ROCKY','Siamese Cat','CREAM',12000,7)
+INSERT INTO Pet_Customer_Relation (Pid,Pname,Breed,Colour,Price,Cid) VALUES (30,'COCO','Pomeranian','TAN',15000,1)
+INSERT INTO Pet_Customer_Relation (Pid,Pname,Breed,Colour,Price,Cid) VALUES (40,'BELLA','Bengal Cat','ORANGE',11000,10)
+INSERT INTO Pet_Customer_Relation (Pid,Pname,Breed,Colour,Price,Cid) VALUES (35,'MAX','Siberian Husky','SPOTTED',9500,5)
+INSERT INTO Pet_Customer_Relation (Pid,Pname,Breed,Colour,Price,Cid) VALUES (25,'GINGER','Ragdoll','Brindle',8700,6)
+
+Select * From Pet_Customer_Relation
+

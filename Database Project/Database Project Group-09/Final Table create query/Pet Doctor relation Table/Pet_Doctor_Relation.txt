@@ -1,0 +1,11 @@
+CREATE TABLE Pet_Doctor_Relation (
+    Pid int constraint Pet_Doctor_Relation_Pid_pk primary key not null,
+    Pname varchar2(30),
+    Breed varchar2(60),
+    Colour varchar2(200),
+    Price int,
+    Did int constraint Pet_Doctor_Relation_Did_fk references Doctors(Did)
+)
+
+Desc Pet_Doctor_Relation
+

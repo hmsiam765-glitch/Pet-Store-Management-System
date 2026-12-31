@@ -1,0 +1,12 @@
+INSERT INTO Vaccines (Vid, Vname, Price, Expire_date, Dose_requirements, Did) VALUES (1, 'Rabies', 200, TO_DATE('2025-01-01', 'YYYY-MM-DD'), 'Single Dose', 1)
+INSERT INTO Vaccines (Vid, Vname, Price, Expire_date, Dose_requirements, Did) VALUES (2, 'Distemper', 150, TO_DATE('2024-12-31', 'YYYY-MM-DD'), 'Two Doses', 2)
+INSERT INTO Vaccines (Vid, Vname, Price, Expire_date, Dose_requirements, Did) VALUES (3, 'Parvovirus', 180, TO_DATE('2025-06-01', 'YYYY-MM-DD'), 'Three Doses', 3)
+INSERT INTO Vaccines (Vid, Vname, Price, Expire_date, Dose_requirements, Did) VALUES (4, 'Canine Hepatitis', 160, TO_DATE('2024-11-15', 'YYYY-MM-DD'), 'Single Dose', 4)
+INSERT INTO Vaccines (Vid, Vname, Price, Expire_date, Dose_requirements, Did) VALUES (5, 'Leptospirosis', 220, TO_DATE('2025-08-10', 'YYYY-MM-DD'), 'Two Doses', 5)
+INSERT INTO Vaccines (Vid, Vname, Price, Expire_date, Dose_requirements, Did) VALUES (6, 'Feline Leukemia', 250, TO_DATE('2024-09-20', 'YYYY-MM-DD'), 'Single Dose', 6)
+INSERT INTO Vaccines (Vid, Vname, Price, Expire_date, Dose_requirements, Did) VALUES (7, 'Bordetella', 140, TO_DATE('2025-03-15', 'YYYY-MM-DD'), 'Single Dose', 7)
+INSERT INTO Vaccines (Vid, Vname, Price, Expire_date, Dose_requirements, Did) VALUES (8, 'Lyme Disease', 300, TO_DATE('2024-12-01', 'YYYY-MM-DD'), 'Two Doses', 8)
+INSERT INTO Vaccines (Vid, Vname, Price, Expire_date, Dose_requirements, Did) VALUES (9, 'FIP', 270, TO_DATE('2025-04-05', 'YYYY-MM-DD'), 'Single Dose', 9)
+INSERT INTO Vaccines (Vid, Vname, Price, Expire_date, Dose_requirements, Did) VALUES (10, 'Panleukopenia', 230, TO_DATE('2025-07-30', 'YYYY-MM-DD'), 'Two Doses', 10)
+
+Select * From Vaccines

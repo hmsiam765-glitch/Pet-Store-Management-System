@@ -1,0 +1,92 @@
+*Basic conditional query
+
+1. Display the name,status,phone number and address of that doctor whose id is 5.
+select dname,status,phone,clinic_address from doctors where did =5
+
+2.Display the owner name, total sell, and registration date of that owners who were registered between june 10, 2020 and january 15,2022
+select oname,total_sell,registration_date from owners where registration_date between '10-jun-2020' and '15-jan-2022'
+
+3.display the name price and expire date of that vaccines whose id in 1 or 8
+select vid,vname, price, expire_date from vaccines where vid in (1,8)
+
+4.Display the unique colour for all pets
+select distinct colour from pets
+
+5.Create a query to display the Doctors name and id who earn more than 70000
+select did,dname,salary from doctors where salary>70000    
+
+*Single row function
+
+1.Display owner name and position of letter 'a' in the name of all owners.
+select oname, instr(oname,'a') from owners
+
+2.Display the number of months between join date to today of all doctors.
+select months_between(sysdate,join_date) from doctors
+
+3.Display all information for those customer whose name starts with F and fourth letter of their name is n. Sort the result in ascending order of total purchase.
+select * from customers where cname like 'F__n%' order by total_purchase asc
+
+4.Display pet name concatenated with breed and colour separated by a underscore.
+select pname||'_'||breed||'_'||colour as pet_information from pets 
+
+5.Display name and name length of that customer whose name is Diana Ross.
+select cname,length(cname) from customers where cname='Diana Ross'
+
+
+*Group function query
+
+1.Write a query to get the difference between highest and lowest price of pets.
+select max(price)-min(price) as Price_difference from pets
+
+2.Display the doctors ID and maximum salary of the doctors where maximum salary is greater than or equal to $80000 (in ascending order).
+select did,max(salary) from doctors having max(salary)>=80000 group by did order by max(salary) asc
+
+3.Write a query to get the customer ID and the minimum purchase for each id in descending order.
+select cid,min(total_purchase) from customers group by cid order by min(total_purchase) desc
+
+*Sub Query
+
+1.Display the name and salary for all doctors who earn more than doctor number 5
+select dname, salary from doctors where salary > (select salary from doctors where did = 5)
+
+2.Display the name and expire date for all vaccines which was expired after vaccine number 3
+select vname, expire_date from vaccines where expire_date > (select expire_date from vaccines where vid = 3)
+
+3.Display owner ID, name and sell for all owners who sells less than maximum sell.
+select oid, oname, total_sell from owners where total_sell < (select max(total_sell) from owners)
+
+
+*View Query
+
+1.Create a view called OWN_VU based on the owner number, owner name and phone number from the owner table.
+
+create view OWN_VIEW as 
+select oid, oname, phone from owners
+select * from OWN_VIEW
+
+2.Create a view named DOC6 that contains the doctor number, doctor name, and specializtion for that doctor whose id is 6. Label the view column of doctor number as DOCTOR_ID znd doctor name as DOCTOR_NAME.
+
+create view DOC6 as 
+select did as DOCTOR_ID, dname as DOCTOR_NAME, specialization from doctors where did=6
+select * from DOC6
+
+* Joining Query
+
+1.List all pets sold by each owner along with the owner's name and total sales
+ 
+select o.oname as OwnerName, p.pname as PetName, o.total_sell from owners o join pets p on o.oid = p.oid
+ 
+
+2.Find the total number of pets sold by each owner along with their totalsales                                                                                                
+ 
+select o.oname as OwnerName, COUNT(P.Pid) AS TotalPetsSold, SUM(O.total_sell) AS TotalSales from owners o join pets p on o.oid = p.oid group
+by o.oname
+
+3.Display the name of vaccines along with the name of doctors associated with them
+ 
+select v.vname, d.dname from vaccines v, doctors d where v.did=d.did(+)
+
+
+4.List all doctors along with their specialization and the pets they have treated                                                                                                 
+ 
+select d.dname as DoctorName, D.Specialization, p.pname as PetName from doctors d join pets p on d.did = p.pid

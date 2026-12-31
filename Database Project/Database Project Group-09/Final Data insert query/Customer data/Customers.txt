@@ -1,0 +1,12 @@
+INSERT INTO Customers (Cid, Cname, Review, Email, Phone, Total_Purchase) VALUES (1, 'Alice Walker', 'Excellent', 'alice@gmail.com', '9876543210', 1500)
+INSERT INTO Customers (Cid, Cname, Review, Email, Phone, Total_Purchase) VALUES (2, 'Bob Stone', 'Good', 'bob@gmail.com', '9876543211', 1200)
+INSERT INTO Customers (Cid, Cname, Review, Email, Phone, Total_Purchase) VALUES (3, 'Chris Martin', 'Excellent', 'chris@gmail.com', '9876543212', 1800)
+INSERT INTO Customers (Cid, Cname, Review, Email, Phone, Total_Purchase) VALUES (4, 'Diana Ross', 'Good', 'diana@gmail.com', '9876543213', 1400)
+INSERT INTO Customers (Cid, Cname, Review, Email, Phone, Total_Purchase) VALUES (5, 'Ethan Hunt', 'Average', 'ethan@gmail.com', '9876543214', 1000)
+INSERT INTO Customers (Cid, Cname, Review, Email, Phone, Total_Purchase) VALUES (6, 'Fiona Blue', 'Excellent', 'fiona@gmail.com', '9876543215', 2000)
+INSERT INTO Customers (Cid, Cname, Review, Email, Phone, Total_Purchase) VALUES (7, 'George King', 'Good', 'george@gmail.com', '9876543216', 1600)
+INSERT INTO Customers (Cid, Cname, Review, Email, Phone, Total_Purchase) VALUES (8, 'Hannah Grace', 'Good', 'hannah@gmail.com', '9876543217', 1300)
+INSERT INTO Customers (Cid, Cname, Review, Email, Phone, Total_Purchase) VALUES (9, 'Ian Clark', 'Average', 'ian@gmail.com', '9876543218', 900)
+INSERT INTO Customers (Cid, Cname, Review, Email, Phone, Total_Purchase) VALUES (10, 'Jessica Lane', 'Excellent', 'jessica@gmail.com', '9876543219', 1700)
+
+Select * From Customers

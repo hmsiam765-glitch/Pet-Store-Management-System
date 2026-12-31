@@ -1,0 +1,7 @@
+CREATE TABLE Owner_Doctor_Relation (
+    ODid int constraint Owner_Doctor_Relation_ODid_pk primary key not null ,
+    Oid int constraint Owner_Doctor_Relation_Oid_fk references Owners(Oid) ,
+    Did int constraint Owner_Doctor_Relation_Did_fk references Doctors(Did)
+)
+
+Desc Owner_Doctor_Relation

@@ -1,0 +1,12 @@
+INSERT INTO Doctors (Did, Dname, Salary, Phone, Join_date, Status, Specialization, Clinic_address) VALUES (1, 'Dr. Alice Green', 80000, '9123456789', TO_DATE('2020-01-01', 'YYYY-MM-DD'), 'Active', 'Veterinarian', 'Clinic 1, Main St')
+INSERT INTO Doctors (Did, Dname, Salary, Phone, Join_date, Status, Specialization, Clinic_address) VALUES (2, 'Dr. Bob White',75000, '9123456790', TO_DATE('2019-06-15', 'YYYY-MM-DD'), 'Active', 'Animal Surgeon', 'Clinic 2, Elm St')
+INSERT INTO Doctors (Did, Dname, Salary, Phone, Join_date, Status, Specialization, Clinic_address) VALUES (3, 'Dr. Carol Black', 82000, '9123456791', TO_DATE('2018-11-20', 'YYYY-MM-DD'), 'Active', 'Dentist', 'Clinic 3, Oak St')
+INSERT INTO Doctors (Did, Dname, Salary, Phone, Join_date, Status, Specialization, Clinic_address) VALUES (4, 'Dr. Daniel Adams', 77000, '9123456792', TO_DATE('2020-05-10', 'YYYY-MM-DD'), 'Active', 'Surgeon', 'Clinic 4, Pine St')
+INSERT INTO Doctors (Did, Dname, Salary, Phone, Join_date, Status, Specialization, Clinic_address) VALUES (5, 'Dr. Eve Lopez', 78000, '9123456793', TO_DATE('2017-03-15', 'YYYY-MM-DD'), 'Active', 'Pathologist', 'Clinic 5, Birch St')
+INSERT INTO Doctors (Did, Dname, Salary, Phone, Join_date, Status, Specialization, Clinic_address) VALUES (6, 'Dr. Frank Hall', 76000, '9123456794', TO_DATE('2021-09-30', 'YYYY-MM-DD'), 'Active', 'Ophthalmologist', 'Clinic 6, Cedar St')
+INSERT INTO Doctors (Did, Dname, Salary, Phone, Join_date, Status, Specialization, Clinic_address) VALUES (7, 'Dr. Grace Evans', 79000, '9123456795', TO_DATE('2022-04-25', 'YYYY-MM-DD'), 'Active', 'Veterinarian', 'Clinic 7, Maple St')
+INSERT INTO Doctors (Did, Dname, Salary, Phone, Join_date, Status, Specialization, Clinic_address) VALUES (8, 'Dr. Henry Moore', 81000, '9123456796', TO_DATE('2019-07-20', 'YYYY-MM-DD'), 'Active', 'Dentist', 'Clinic 8, Walnut St')
+INSERT INTO Doctors (Did, Dname, Salary, Phone, Join_date, Status, Specialization, Clinic_address) VALUES (9, 'Dr. Ivy Perez', 78000, '9123456797', TO_DATE('2021-02-15', 'YYYY-MM-DD'), 'Active', 'Animal Surgeon', 'Clinic 9, Cherry St')
+INSERT INTO Doctors (Did, Dname, Salary, Phone, Join_date, Status, Specialization, Clinic_address) VALUES (10, 'Dr. Jack Miller', 74000, '9123456798', TO_DATE('2023-06-05', 'YYYY-MM-DD'), 'Active', 'Surgeon', 'Clinic 10, Poplar St')
+
+Select * From Doctors

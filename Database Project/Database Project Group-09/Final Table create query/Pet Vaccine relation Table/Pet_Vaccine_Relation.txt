@@ -1,0 +1,7 @@
+CREATE TABLE Pet_Vaccine_Relation (
+    Vpid int constraint Pet_Vaccine_Relation_Vpid_pk primary key not null,
+    Vid int constraint Pet_Vaccine_Relation_Vid_fk references Vaccines(Vid),
+    Pid int constraint Pet_Vaccine_Relation_Pid_fk references Pets(Pid)
+)
+
+Desc Pet_Vaccine_Relation
